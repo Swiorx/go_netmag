@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GO NetMag</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { margin: 0; background-color: #09090b; height: 100vh; overflow: hidden; }
+        .custom-scroll { scrollbar-color: #27272a transparent; scrollbar-width: thin; }
+        .custom-scroll::-webkit-scrollbar { width: 6px; }
+        .custom-scroll::-webkit-scrollbar-track { background: #09090b; }
+        .custom-scroll::-webkit-scrollbar-corner { background: #18181b; } 
+        .custom-scroll::-webkit-scrollbar-thumb { background: #27272a; border-radius: 6px; }
+        .custom-scroll::-webkit-scrollbar-thumb:hover { background: #3f3f46; }
+    </style>
+  </head>
+  <body class="text-zinc-300 font-sans antialiased selection:bg-indigo-500/30">
+    <div id="app" class="h-full flex flex-col"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
